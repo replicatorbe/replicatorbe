@@ -8,6 +8,7 @@ domotique. Python, Go, PHP, Java. Basé à Bruxelles. 🇧🇪
 [![Site](https://img.shields.io/badge/fafchamps.be-0a0a0a?style=for-the-badge&logo=hackthebox&logoColor=white)](https://www.fafchamps.be)
 [![Jeedom](https://img.shields.io/badge/11_plugins_Jeedom-3ba55d?style=for-the-badge)](https://github.com/replicatorbe/jeedom-plugins)
 [![IRC](https://img.shields.io/badge/13_projets_IRC-6d3fbf?style=for-the-badge)](https://github.com/replicatorbe/irc-stack)
+[![Wolfplex](https://img.shields.io/badge/Wolfplex-Charleroi-f5a623?style=for-the-badge)](https://www.wolfplex.org)
 
 </div>
 
@@ -66,6 +67,15 @@ scripts bricolés qui ont fini par devenir de vrais plugins.
 - **Rien n'est effacé en cas d'erreur.** Une source indisponible laisse la dernière valeur connue en place. Un plugin ne ment pas par zéro.
 - **La logique métier se teste hors ligne.** Sans box, sans base, sans matériel — sinon elle n'est pas testée.
 - **Publier plutôt que perdre.** Les services ferment, les réseaux sont démantelés. Le code est nettoyé de ce qui était propre au site, puis publié — y compris quand il est vieux, à condition de le dire.
+
+---
+
+### Hors de ce compte
+
+[**Wolfplex**](https://www.wolfplex.org) — le hackerspace de Charleroi, dont les
+projets vivent sous l'organisation [@wolfplex](https://github.com/wolfplex) :
+l'API du site, des extensions MediaWiki et le thème du wiki. Le code y est
+collectif, pas le mien.
 
 ---
 
