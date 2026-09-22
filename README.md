@@ -6,7 +6,7 @@
 domotique. Python, Go, PHP, Java. Basé à Bruxelles. 🇧🇪
 
 [![Site](https://img.shields.io/badge/fafchamps.be-0a0a0a?style=for-the-badge&logo=hackthebox&logoColor=white)](https://www.fafchamps.be)
-[![Jeedom](https://img.shields.io/badge/11_plugins_Jeedom-3ba55d?style=for-the-badge)](https://github.com/replicatorbe/jeedom-plugins)
+[![Jeedom](https://img.shields.io/badge/15_plugins_Jeedom-3ba55d?style=for-the-badge)](https://github.com/replicatorbe/jeedom-plugins)
 [![IRC](https://img.shields.io/badge/13_projets_IRC-6d3fbf?style=for-the-badge)](https://github.com/replicatorbe/irc-stack)
 [![Wolfplex](https://img.shields.io/badge/Wolfplex-f5a623?style=for-the-badge)](https://www.wolfplex.org)
 
@@ -20,10 +20,17 @@ dépôts.
 
 ### 🏠 [**jeedom-plugins**](https://github.com/replicatorbe/jeedom-plugins) — domotique
 
-Onze plugins libres pour [Jeedom](https://jeedom.com), en PHP natif, **sans
-aucune dépendance à installer**. Caméras et portier Dahua, onduleurs Solplanet
-relevés en local, découverte automatique d'un broker MQTT, éclairage,
-simulation de présence apprise sur l'historique, robot aspirateur.
+Quinze plugins libres pour [Jeedom](https://jeedom.com), en PHP natif, **sans
+aucune dépendance à installer**. Un second dashboard tactile, caméras et portier
+Dahua, détection de présence qui ne se laisse pas piéger par une balise qui
+hoquette, onduleurs Solplanet relevés en local, découverte automatique d'un
+broker MQTT, éclairage et volets pilotés par le soleil, simulation de présence
+apprise sur l'historique, robot aspirateur, assistant en langage naturel.
+
+Une seule exception à la règle, par nécessité : **JeeTerm**, un vrai terminal
+dans le navigateur, à la manière de celui de Home Assistant. Un shell ne tient
+pas dans une requête PHP : il installe ses dépendances (un démon Python sans
+`pip`, un relais WebSocket dans Apache).
 
 Et trois plugins **spécifiquement belges**, parce que l'écosystème Jeedom
 s'arrête souvent à la frontière : météo officielle de l'IRM/KMI, calendrier des
