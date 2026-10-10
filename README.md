@@ -3,10 +3,10 @@
 ### Jérôme Fafchamps — `sMug`
 
 **Systèmes & sécurité.** Modération IRC à grande échelle, détection d'abus,
-domotique. Python, Go, PHP, Java. Basé à Bruxelles. 🇧🇪
+domotique. PHP, Python, Go, Java, Kotlin. Basé à Bruxelles. 🇧🇪
 
 [![Site](https://img.shields.io/badge/fafchamps.be-0a0a0a?style=for-the-badge&logo=hackthebox&logoColor=white)](https://www.fafchamps.be)
-[![Jeedom](https://img.shields.io/badge/15_plugins_Jeedom-3ba55d?style=for-the-badge)](https://github.com/replicatorbe/jeedom-plugins)
+[![Jeedom](https://img.shields.io/badge/33_plugins_Jeedom-3ba55d?style=for-the-badge)](https://github.com/replicatorbe/jeedom-plugins)
 [![IRC](https://img.shields.io/badge/13_projets_IRC-6d3fbf?style=for-the-badge)](https://github.com/replicatorbe/irc-stack)
 [![Wolfplex](https://img.shields.io/badge/Wolfplex-f5a623?style=for-the-badge)](https://www.wolfplex.org)
 
@@ -20,21 +20,21 @@ dépôts.
 
 ### 🏠 [**jeedom-plugins**](https://github.com/replicatorbe/jeedom-plugins) — domotique
 
-Quinze plugins libres pour [Jeedom](https://jeedom.com), en PHP natif, **sans
-aucune dépendance à installer**. Un second dashboard tactile, caméras et portier
-Dahua, détection de présence qui ne se laisse pas piéger par une balise qui
-hoquette, onduleurs Solplanet relevés en local, découverte automatique d'un
-broker MQTT, éclairage et volets pilotés par le soleil, simulation de présence
-apprise sur l'historique, robot aspirateur, assistant en langage naturel.
+Trente-trois plugins libres pour [Jeedom](https://jeedom.com), en PHP pour
+l'essentiel. Trente n'installent **rien** ; les trois autres (un terminal,
+ESPHome, un pont Matter) ne pouvaient pas faire autrement, et le disent.
+Caméras, portier et alarme Ajax, présence, solaire et compteur P1, chauffage et
+clim, Shelly et balises Bluetooth par MQTT, ESPHome, Google Home par Matter,
+TV, Sonos, LED, lumières et volets qui suivent le soleil, un second dashboard,
+des écrans muraux ESP32.
 
-Une seule exception à la règle, par nécessité : **JeeTerm**, un vrai terminal
-dans le navigateur, à la manière de celui de Home Assistant. Un shell ne tient
-pas dans une requête PHP : il installe ses dépendances (un démon Python sans
-`pip`, un relais WebSocket dans Apache).
-
-Et trois plugins **spécifiquement belges**, parce que l'écosystème Jeedom
+Et cinq plugins **spécifiquement belges**, parce que l'écosystème Jeedom
 s'arrête souvent à la frontière : météo officielle de l'IRM/KMI, calendrier des
-collectes de déchets, suivi des trains SNCB/NMBS pour navetteurs.
+collectes de déchets, trains SNCB/NMBS pour navetteurs, pannes de courant ORES
+et coupures d'eau SWDE.
+
+Autour, un firmware ESP32 et deux applications Android TV en Kotlin : la
+maison à la télécommande, et les caméras Dahua sur la TV.
 
 ### 🛰️ [**irc-stack**](https://github.com/replicatorbe/irc-stack) — IRC et modération
 
@@ -69,7 +69,7 @@ scripts bricolés qui ont fini par devenir de vrais plugins.
 
 ### Comment je travaille
 
-- **Pas de dépendance si on peut s'en passer.** Un plugin qui exige `pip` ou `composer` à l'installation est un plugin qui cassera un jour.
+- **Pas de dépendance si on peut s'en passer.** Un plugin qui exige `pip` ou `composer` à l'installation est un plugin qui cassera un jour. Quand on ne peut vraiment pas, elle s'installe depuis Jeedom, et c'est dit clairement.
 - **Les modes de panne se choisissent.** Chaque contrôle échoue dans un sens décidé à l'avance, et documenté : fermé quand un faux négatif coûte plus cher, ouvert quand c'est l'inverse.
 - **Rien n'est effacé en cas d'erreur.** Une source indisponible laisse la dernière valeur connue en place. Un plugin ne ment pas par zéro.
 - **La logique métier se teste hors ligne.** Sans box, sans base, sans matériel — sinon elle n'est pas testée.
