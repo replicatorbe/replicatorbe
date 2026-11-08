@@ -55,7 +55,7 @@ que sanctionner après.
 
 | Projet | De quoi il s'agit |
 |:---|:---|
-| [**fafchamps.be**](https://github.com/replicatorbe/fafchamps.be) | Mon site : page unique statique, thème terminal, activité GitHub alimentée par un cron PHP |
+| [**fafchamps.be**](https://www.fafchamps.be) | Mon site : page unique statique, thème terminal, activité GitHub alimentée par un cron PHP |
 | [**kiosk-dashboard**](https://github.com/replicatorbe/kiosk-dashboard) | Affichage kiosk Chromium bi-écran sous X11, avec relance auto et reprise après coupure réseau |
 | [**ninjaOneScriptPS**](https://github.com/replicatorbe/ninjaOneScriptPS) | Scripts PowerShell pour NinjaOne RMM : supervision, remédiation, automatisation de postes Windows |
 | [**disc-cloud-tracker**](https://github.com/replicatorbe/disc-cloud-tracker) | Petit endpoint PHP de télémétrie et position GPS pour routeur Teltonika RUT955 |
