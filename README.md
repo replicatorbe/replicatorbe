@@ -5,7 +5,7 @@
 **Systèmes & sécurité.** Modération IRC à grande échelle, détection d'abus,
 domotique. PHP, Python, Go, Java, Kotlin. Basé à Bruxelles. 🇧🇪
 
-[![Site](https://img.shields.io/badge/fafchamps.be-0a0a0a?style=for-the-badge&logo=hackthebox&logoColor=white)](https://www.fafchamps.be)
+[![Site](https://img.shields.io/badge/fafchamps.be-0a0a0a?style=for-the-badge)](https://www.fafchamps.be)
 [![Jeedom](https://img.shields.io/badge/33_plugins_Jeedom-3ba55d?style=for-the-badge)](https://github.com/replicatorbe/jeedom-plugins)
 [![IRC](https://img.shields.io/badge/13_projets_IRC-6d3fbf?style=for-the-badge)](https://github.com/replicatorbe/irc-stack)
 [![Wolfplex](https://img.shields.io/badge/Wolfplex-f5a623?style=for-the-badge)](https://www.wolfplex.org)
