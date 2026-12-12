@@ -24,9 +24,3 @@ ban, corrélation d'empreintes. Fil conducteur : **ne jamais perdre l'IP réelle
 Trente-trois plugins libres, presque tous sans dépendance : caméras et alarme,
 présence, énergie, MQTT, ESPHome, Matter, et cinq services publics belges
 (IRM, SNCB, ORES, SWDE, collectes). Plus un firmware ESP32 et deux applis Android TV.
-
-### Comment je travaille
-
-- **Les modes de panne se choisissent** à l'avance, et se documentent.
-- **Rien n'est effacé en cas d'erreur** : une source muette laisse la dernière valeur connue.
-- **Publier plutôt que perdre** : le vieux code est nettoyé et publié, en le disant.
