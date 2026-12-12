@@ -1,6 +1,6 @@
 <div align="center">
 
-### Jérôme Fafchamps — `sMug`
+### `sMug` - Jérôme Fafchamps 
 
 **Systèmes & sécurité.** Modération IRC à grande échelle, détection d'abus,
 domotique. PHP, Python, Go, Java, Kotlin. Basé à Bruxelles. 🇧🇪
