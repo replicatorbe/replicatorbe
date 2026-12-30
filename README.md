@@ -13,15 +13,6 @@ domotique. PHP, Python, Go, Java, Kotlin, C++. Basé à Bruxelles. 🇧🇪
 
 ---
 
-### 🔐 Sécurité — correctifs acceptés en amont
-
-Deux corrections de contrôle d'accès proposées à **Jeedom** et intégrées par les mainteneurs :
-
-- [**jeedom/core#3538**](https://github.com/jeedom/core/pull/3538) — la fenêtre du widget mobile réservée aux administrateurs, comme sa version bureau *(08/10/2026)*
-- [**jeedom/core#3576**](https://github.com/jeedom/core/pull/3576) — lecture des clés de configuration sensibles réservée aux administrateurs *(14/10/2026)*
-
-Ce qui s'est passé ensuite : [une faille corrigée en septembre, exploitée à Noël](https://www.fafchamps.be/blog/une-faille-corrigee-en-septembre-exploitee-a-noel/).
-
 ### 🏠 Home Assistant — domotique
 
 Une maison pilotée **en local** : du matériel bon marché, peu de cloud, et des services belges.
@@ -45,3 +36,5 @@ ban, corrélation d'empreintes. Fil conducteur : **ne jamais perdre l'IP réelle
 ### 🧩 [**jeedom-plugins**](https://github.com/replicatorbe/jeedom-plugins) — plugins Jeedom
 
 Plus de trente plugins libres : caméras, alarme, présence, énergie et services belges.
+J'ai aussi proposé deux correctifs de contrôle d'accès au cœur de Jeedom, intégrés en octobre 2026
+([#3538](https://github.com/jeedom/core/pull/3538), [#3576](https://github.com/jeedom/core/pull/3576)).
